@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+
+<div class="mainDiv" id="mainDiv">
+
+    <!-- Header -->
+    <div class="mainDiv1" id="mainDiv1">
+        <p class="titleIcon">⛅</p>
+        <p class="title">Weather App</p>
+        <input type="text" required placeholder= "🔍 Enter city name" id="city">
+        <button id="searchBtn">Search</button>
+        <p class="location" id="location">⊕ New Delhi, IN</p>
+    </div>
+
+    <!-- Middle Section -->
+    <div class="mainDiv2">
+
+        <!-- Left Box -->
+        <div class="leftBox">
+
+            <div class="left1">
+               <p class="city" id="mainLocation">New Delhi, India</p>
+               <p class="dateTime" id="date">Saturday, 18 May 2024</p>
+               <p class="dateTime" id="time">2:30 PM</p>
+               <p class="sunIcon">☀️</p>
+            </div>
+
+            <div class="left2">  
+                <div class="innerLeft"> 
+                   <h1 class="temp" id="temp">45.25</h1>
+                   <p class="celcius">°C</p>
+                </div>   
+               <h4 id="description">Sunny</h4>
+               <h4 id="feelLike">Feels like 44°C</h4>
+            </div>
+
+            <div class="left3">   
+               <p id="temperature">🌞 Temperature: 42°C</p>
+               <p id="humidity">💧 Humidity: 28%</p>
+               <p id="wind">💨 Wind: 18 km/h</p>
+               <p id="visibility">👀 Visibility: 10 km</p>
+            </div>
+
+        </div>
+
+        <!-- Right Box -->
+        <div class="rightBox">
+            <p class="statusTitle">Weather Status</p>
+            <div class="right1">
+                <p class="alert">⚠️</p>
+                <div class="innerRight">
+                   <h2 class="hot" id="status">VERY HOT</h2>
+                   <p id="statusDescription">Stay hydrated and avoid direct sunlight</p>
+                   <button class="alertBtn" id="alertBtn">ALERT MODE</button>
+                </div>
+            </div>       
+
+            <div class="right2">
+                <p>Heat Index: 44°C</p>
+                <p>UV Index: Very High</p>
+                <p>Air Quality Index: 78 (Moderate)</p>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+<script src="script1.js"></script>
+
+</body>
+</html>
